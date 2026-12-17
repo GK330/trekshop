@@ -233,7 +233,7 @@ justifiées dans le plan de tests.
 - **Responsable** : l'auteur d'un changement met à jour la doc ; le relecteur vérifie (checklist § 3.3).
 - **Definition of Done** : une fonctionnalité n'est pas terminée tant que sa doc n'est pas à jour.
 - **Publication** : le site VitePress est généré depuis `docs/` (`npm run docs:build`, qui **échoue si un lien est mort**)
-  et redéployé à chaque version sur l'hébergement statique de l'équipe ; tout membre peut proposer une modification
+  et redéployé automatiquement par Vercel à chaque push sur `main` (configuration dans `vercel.json`) ; tout membre peut proposer une modification
   de n'importe quelle page (voir [Contribuer](contribuer.md#maintenir-la-documentation)).
 - **Versionnement** : la doc suit les versions du code (même dépôt, même revue) ; le journal des versions est dans [Contribuer](contribuer.md).
 - **Revue trimestrielle** : relire le dépannage et les ADR, archiver ce qui est obsolète.

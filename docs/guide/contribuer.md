@@ -47,15 +47,15 @@ sur les mêmes scénarios que `sqlite-repositories.int.test.ts`, puis les inject
 
 ## Maintenir la documentation {#maintenir-la-documentation}
 
-| Règle                           | Comment                                                                                                  |
-| ------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| La doc vit avec le code         | Dossier `docs/`, Markdown, modifiée dans la **même livraison** que le code qu'elle décrit                |
-| La doc est relue                | Elle fait partie de la revue de code (checklist du [guide](bonnes-pratiques.md#checklist-relecteur))     |
-| La doc est publiée              | `npm run docs:build` génère le site VitePress (`docs/.vitepress/dist`), republié à chaque version        |
-| Tout le monde peut contribuer   | Modifier le `.md` concerné dans `docs/` et le proposer en revue, comme du code                           |
-| Les décisions sont tracées      | Nouvel ADR (modèle dans [l'index des ADR](../adr/index.md)), jamais de réécriture d'un ADR accepté       |
-| Les schémas restent modifiables | Schémas **Mermaid** en texte dans le Markdown : modifiables et relisibles en revue, sans outil de dessin |
-| Les résultats sont datés        | Tests et couverture du plan de tests datés à chaque mise à jour                                          |
+| Règle                           | Comment                                                                                                                   |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| La doc vit avec le code         | Dossier `docs/`, Markdown, modifiée dans la **même livraison** que le code qu'elle décrit                                 |
+| La doc est relue                | Elle fait partie de la revue de code (checklist du [guide](bonnes-pratiques.md#checklist-relecteur))                      |
+| La doc est publiée              | `npm run docs:build` génère le site VitePress (`docs/.vitepress/dist`), republié par Vercel à chaque push (`vercel.json`) |
+| Tout le monde peut contribuer   | Modifier le `.md` concerné dans `docs/` et le proposer en revue, comme du code                                            |
+| Les décisions sont tracées      | Nouvel ADR (modèle dans [l'index des ADR](../adr/index.md)), jamais de réécriture d'un ADR accepté                        |
+| Les schémas restent modifiables | Schémas **Mermaid** en texte dans le Markdown : modifiables et relisibles en revue, sans outil de dessin                  |
+| Les résultats sont datés        | Tests et couverture du plan de tests datés à chaque mise à jour                                                           |
 
 ### Générer et prévisualiser le site
 
