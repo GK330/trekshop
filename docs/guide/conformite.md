@@ -22,7 +22,7 @@
 | Doc : mode d'emploi de l'API                                                           | ✅     | [Mode d'emploi de l'API](api.md) : routes, exemples `curl`, codes d'erreur, scénario complet testé                                              |
 | Doc : CLAUDE.md                                                                        | ✅     | `CLAUDE.md` à la racine, reproduit dans [la doc](../technique/claude-md.md)                                                                     |
 | Doc : journal IA, 2 erreurs de l'IA corrigées                                          | ✅     | [Journal IA](../technique/journal-ia.md) : 2 erreurs détaillées + 4 autres relevées                                                             |
-| Doc déployée et accessible par une URL                                                 | ✅     | Site VitePress statique (`npm run docs:build`) déployé sur un hébergement statique                                                              |
+| Doc déployée et accessible par une URL                                                 | ✅     | Site VitePress déployé sur Vercel : <https://trekshop-docs-snowy.vercel.app> (republié automatiquement à chaque push, config `vercel.json`)     |
 | Rendu : zip du code + URL de la doc, **anonymes**                                      | ✅     | Aucun nom, email ni nom d'école dans le code, la doc, les métadonnées (`package.json`) ou l'archive (vérifié par recherche)                     |
 | Bonus : front React                                                                    | ➖     | Non réalisé (bonus facultatif) : l'effort a porté sur la qualité, les tests et la documentation                                                 |
 

@@ -55,7 +55,8 @@ features:
 | `.vitepress/`   | Configuration du site (navigation, recherche, schémas)                             |
 
 La documentation est **versionnée avec le code** : toute modification de comportement met à jour la page concernée
-dans la même livraison (voir [Contribuer](guide/contribuer.md)).
+dans la même livraison (voir [Contribuer](guide/contribuer.md)). Version en ligne : <https://trekshop-docs-snowy.vercel.app>, republiée automatiquement
+par Vercel à chaque modification.
 
 ## État qualité (17/12/2026)
 

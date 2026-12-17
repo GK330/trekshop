@@ -3,6 +3,8 @@
 API e-commerce d'une boutique de randonnée : Express + TypeScript, vertical slices, inversion de dépendance,
 98 tests en Given / When / Then.
 
+**Documentation en ligne : <https://trekshop-docs-snowy.vercel.app>**
+
 ```bash
 npm install
 npm run quality     # types + lint + Given/When/Then + format + 98 tests + couverture
@@ -12,6 +14,7 @@ npm run docs:dev    # documentation (VitePress) en local
 
 | Sujet                          | Lien                                                             |
 | ------------------------------ | ---------------------------------------------------------------- |
+| Documentation en ligne         | <https://trekshop-docs-snowy.vercel.app>                         |
 | Documentation (accueil)        | [docs/index.md](docs/index.md)                                   |
 | Mode d'emploi de l'API         | [docs/guide/api.md](docs/guide/api.md)                           |
 | Guide de bonnes pratiques      | [docs/guide/bonnes-pratiques.md](docs/guide/bonnes-pratiques.md) |
